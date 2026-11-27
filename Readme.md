@@ -13,7 +13,10 @@ Hey 👋, I'm Aman
   <a href="https://github.com/Xevanta">
     <img src="https://img.shields.io/badge/GitHub-Xevanta-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>---
+</p>
+
+
+---
 
 💫 About Me
 
@@ -30,7 +33,10 @@ Hey 👋, I'm Aman
   💻 Software Development &nbsp; • &nbsp; 🧪 Tech Experiments &nbsp; • &nbsp; ⚡ Learning by Building
 </p><p align="center">
   <i>Building skills one step at a time.</i>
-</p>---
+</p>
+
+
+---
 
 🛠️ Tools of the Trade
 
@@ -41,7 +47,10 @@ Hey 👋, I'm Aman
   <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white" alt="Heroku" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-</p>---
+</p>
+
+
+---
 
 📊 GitHub Stats
 
@@ -51,13 +60,19 @@ Hey 👋, I'm Aman
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xevanta&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p><p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Xevanta&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>---
+</p>
+
+
+---
 
 💡 Random Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Developer Quote" />
-</p>---
+</p>
+
+
+---
 
 👀 Visitors
 
